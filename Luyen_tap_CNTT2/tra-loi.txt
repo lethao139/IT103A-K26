@@ -1,0 +1,22 @@
+Họ tên: Lê Thảo
+Mã sinh viên
+Lớp CNTT1
+Mã đề A
+
+Câu 1: 
+- Trang có chữ nhưng mất màu vì : index.html và style.css không cùng cấp.
+- <link rel="stylesheet" href="css/style.css">
+- Nếu chỉ sửa trong Elements : thì màu không còn vì nó chỉ sửa tạm thời chứ không lưu trong file.
+- Muốn lưu lâu dài : sửa trực tiếp trong file style.css.
+
+Câu 2:
+- Đường dẫn kèm chuỗi truy vấn: /tim?buoi=sang
+- Bấm nhãn chọn ô chữ và gửi từ khóa tên q: 
+  <label for="q">Từ khóa</label> 
+  <input id="q" name="q" value="anh pho">
+- Đường dẫn sau sửa : /tim?q=anh+pho&buoi=sang
+- Checkbox không có trong dữ liệu vì : nó không được tích chọn -> trình duyệt không gửi dữ liệu về.
+Câu 3:
+- A màu teal, B màu purple.
+- Vì: thẻ A có thêm class note có độ ưu tiên cao hơn nên A = teal, B = purple.
+- Quy tắc đổi thẻ A sang navy: p.note { color: navy; }
